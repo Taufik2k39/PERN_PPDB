@@ -1,0 +1,28 @@
+# --- General ---
+.DS_Store
+Thumbs.db
+*.log
+.env
+
+# --- Node.js ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- Backend (Express/Node) ---
+backend/node_modules/
+backend/dist/
+backend/coverage/
+backend/.env
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.swp
+
+# --- OS ---
+*.tmp
+*.bak
+
+
