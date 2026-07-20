@@ -363,7 +363,7 @@ function Navbar() {
                                 <span>{score.label}</span>
                                 <span className="font-semibold">{score.value}</span>
                               </div>
-                              <div className="h-2 rounded-full bg-slate-100">
+                              <div className="h-2 rounded-full bg-slate-100 dark:bg-slate-700">
                                 <div
                                   className="h-2 rounded-full bg-emerald-500"
                                   style={{ width: getBarWidth(score.value, scoreMax) }}
@@ -398,6 +398,7 @@ function Navbar() {
                 </DialogContent>
               </Dialog>
             )}
+
             {isAdmin && (
               <ResponsiveNavLink
                 to="/about"
@@ -412,15 +413,15 @@ function Navbar() {
                 className="rounded-lg border border-white/30 bg-white/10 px-3 py-1.5 text-xs font-semibold text-white hover:bg-white/25"
               >
                 Statistik
-               </ResponsiveNavLink>
+              </ResponsiveNavLink>
             )}
             {isAdmin && (
               <ResponsiveNavLink
-              to="/admin/me"
-              className="rounded-lg border border-white/30 bg-white/10 px-3 py-1.5 text-xs font-semibold text-white hover:bg-white/25"
-            >
-              Profil Admin
-            </ResponsiveNavLink>
+                to="/admin/me"
+                className="rounded-lg border border-white/30 bg-white/10 px-3 py-1.5 text-xs font-semibold text-white hover:bg-white/25"
+              >
+                Profil Admin
+              </ResponsiveNavLink>
             )}
           </nav>
         </div>

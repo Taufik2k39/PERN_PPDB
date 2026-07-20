@@ -143,12 +143,12 @@ function AcceptanceTrendChart({
 
       <div className="grid gap-2 sm:grid-cols-2 xl:grid-cols-3">
         {points.map((point) => (
-          <div key={`${point.key}-summary`} className="rounded-2xl border border-slate-200 bg-white px-3 py-2.5 text-sm shadow-sm">
+          <div key={`${point.key}-summary`} className="rounded-2xl border border-slate-200 bg-white px-3 py-2.5 text-sm shadow-sm dark:bg-slate-700 dark:text-white">
             <div className="flex items-center justify-between gap-3">
-              <span className="font-medium text-slate-800">{point.label}</span>
-              <span className="text-emerald-600">{point.acceptanceRate}%</span>
+              <span className="font-medium text-slate-800 dark:text-slate-300">{point.label}</span>
+              <span className="text-emerald-600 dark:text-emerald-300">{point.acceptanceRate}%</span>
             </div>
-            <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs text-slate-500">
+            <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs text-slate-500 dark:text-slate-300">
               <span>Total {point.totalCount}</span>
               <span>Diterima {point.acceptedCount}</span>
               <span>Ditolak {point.rejectedCount}</span>
